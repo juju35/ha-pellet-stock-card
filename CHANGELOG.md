@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2 - 2026-12-17
+
+### Fixes
+
+- Fix the mini card `-1` and expand button layout (`flex: none`) so the expand button stays circular.
+
 ## 1.0.1 - 2026-12-17
 
 ### Fixes
