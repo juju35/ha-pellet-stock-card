@@ -1,6 +1,6 @@
 {
   "name": "ha-pellet-stock-card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Illustrated Lovelace cards for Home Assistant to track pellet and bulk stock: pallet level, burn rate, autonomy, order deadline, season budget and one-tap bag tracking.",
   "private": true,
   "type": "module",

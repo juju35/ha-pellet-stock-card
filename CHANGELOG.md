@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 - 2026-12-17
+
+### Fixes
+
+- Omit attributes (`no_attributes: true`) when fetching Home Assistant history for faster queries, and document the Home Assistant 2024.8+ prerequisite in the README.
+
 ## 1.0.0 - 2026-12-17
 
 ### Features

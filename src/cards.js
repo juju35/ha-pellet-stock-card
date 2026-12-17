@@ -152,6 +152,7 @@ export class PelletStockBase extends HTMLElement {
         end_time: end,
         entity_ids: [entity],
         minimal_response: true,
+        no_attributes: true,
         significant_changes_only: false,
       })
       .then((res) => {
