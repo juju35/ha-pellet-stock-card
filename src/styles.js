@@ -186,7 +186,8 @@ export const STYLE = `
   .mini-name { font-size: 14px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .mini-sub { font-size: 12px; color: var(--secondary-text-color); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .mini-acts { display: flex; align-items: center; gap: 6px; flex: none; }
-  .mini-acts .rbtn { position: static; width: 32px; height: 32px; }
+  .mini-acts .btn.primary { flex: none; }
+  .mini-acts .rbtn { position: static; width: 32px; height: 32px; flex: none; }
   .mini-extra { padding: 0 12px 10px; }
 
   /* Zoom overlay when mini card expands */
