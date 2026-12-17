@@ -45,6 +45,10 @@ Works both with your own template sensors **and completely standalone** — give
 
 The cards work with standard Home Assistant helpers (`input_number`, `input_button`, `button`, `script`, `sensor`) and the built-in [History](https://www.home-assistant.io/integrations/history/) integration.
 
+## Prerequisites
+
+Home Assistant 2024.8 or later, and an `input_number` or `sensor` entity for the remaining stock (plus the [History](https://www.home-assistant.io/integrations/history/) / [Recorder](https://www.home-assistant.io/integrations/recorder/) integration for autonomous burn-rate calculation and the weekly chart).
+
 <!-- ha-marketplace:exclude-start -->
 ## Installation
 
