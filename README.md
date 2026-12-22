@@ -30,7 +30,7 @@ The cards work both with your own template sensors **and standalone** — give t
 ## Features
 
 - Two cards: **Pellet Stock** (`custom:pellet-stock-card`) and **Pellet Stock mini** (`custom:pellet-stock-mini-card`), the mini card opening the full card in place
-- **Illustrated 90 px header**: a stylized pallet with stacked bags (or firewood logs, heating oil tank or kibble bin depending on the `preset`) that empties proportionally to `bags_left / pallet_size`; the scene follows Home Assistant's light and dark themes (`illustration_theme` forces day or night)
+- **Illustrated 90 px header**: a wooden shed by a fir forest with a pallet of stacked bags (or firewood logs, a heating oil tank or a kibble bin depending on the `preset`) that empties proportionally to `bags_left / pallet_size`, and a red sign when the stock is critical; the scene follows Home Assistant's light and dark themes (`illustration_theme` forces day or night)
 - **Burn rate, autonomy and deadlines**: days per bag and bags per week, autonomy in days, estimated stockout date and order deadline (`stockout - delivery delay - safety margin`), highlighted in amber (`warning_days`, 21 d by default) or red (`critical_days`, 10 d by default) when approaching
 - **Season planning and budget**: quantity to order to reach `season_end` (`1 pallet + 4 bags`), daily cost (`cost/day`), spent this season and estimated remaining budget
 - **Weekly consumption chart**: 12-week bar chart of consumption over the season

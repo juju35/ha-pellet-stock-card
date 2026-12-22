@@ -1,7 +1,7 @@
 // ---------------------------------------------------------------------------
 // Cards: PelletStockCard and PelletStockMiniCard
 // ---------------------------------------------------------------------------
-import { ringGaugeSvg, stockArtSvg } from "./artwork.js";
+import { fitScene, ringGaugeSvg, stockArtSvg } from "./artwork.js";
 import { ICONS, psPlacePill } from "./core.js";
 import { clamp, domainOf, esc, fmtCurrency, fmtDateShort, fmtNum, intlLocale, lang, svgIcon, t } from "./helpers.js";
 import { rcMorph } from "./in-place-redraw.js";
@@ -180,6 +180,7 @@ export class PelletStockBase extends HTMLElement {
       const ground = hdr.querySelector(".ground");
       if (head && row) psPlacePill(head, row, ground);
     }
+    fitScene(this.shadowRoot, ".head :is(.name, .pill, .sub)", 0.5);
   }
 
   _onOutside() {
@@ -339,15 +340,15 @@ export class PelletStockBase extends HTMLElement {
   }
 
   _renderHeader(model, locale, closeBtn = false) {
-    const night = this._isDark() ? " night" : "";
+    const night = this._isDark();
     const sub =
       model.bagsLeft !== null
         ? `${fmtNum(model.bagsLeft, 0, locale)} / ${fmtNum(model.palletSize, 0, locale)} ${model.unitPlural} · ${model.pct} %`
         : this._tr("st_no_data");
 
     return `
-      <div class="hdr${night}${closeBtn ? " has-btn" : ""}">
-        <div class="scene">${stockArtSvg(model)}</div>
+      <div class="hdr${night ? " night" : ""}${closeBtn ? " has-btn" : ""}">
+        ${stockArtSvg(model, night)}
         <div class="ground"></div>
         <div class="head">
           <div class="badge-icon">${this._badgeIconHtml(model)}</div>

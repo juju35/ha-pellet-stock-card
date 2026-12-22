@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 - 2026-12-22
+
+### Features
+- The illustrated header is redrawn as a wooden shed by a fir forest, day and night, with a sack, a trolley and the stock at the right.
+- The bags, the logs, the oil tank and the kibble bin keep emptying with the stock, its missing part outlined; a red sign shows when the stock is critical.
+- The picture fades in right of the text, whatever the length of the title and the width of the card.
+
 ## 1.0.2 - 2026-12-17
 
 ### Fixes
