@@ -12,6 +12,9 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-pellet-stock-card/main/images/icon.svg" alt="Pellet Stock Card" width="120"></p>
 
+<p align="center">💛 <b>Free and open source.</b> Support my work with a coffee or a <a href="https://github.com/juju35/ha-pellet-stock-card">star on GitHub ⭐</a><br>
+<a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
+
 Lovelace cards for Home Assistant to track **pellet and bulk stock**: a stylized pallet that empties bag by bag, burn rate, autonomy, estimated stockout and order deadlines, quantity needed to finish the season, season budget, weekly consumption chart, and one-tap bag intake with 5-second undo.
 
 The cards work both with your own template sensors **and standalone** — give them only an `input_number` (or `input_button`) and a pallet size, and they derive the burn rate, autonomy, order deadline, season requirement and weekly consumption chart directly from Home Assistant history. They also generalize to **water softener salt**, **firewood**, **heating oil**, **kibble**, or any custom unit.
