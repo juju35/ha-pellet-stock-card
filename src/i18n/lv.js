@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Apstiprināt pirms paņemšanas",
   ed_confirm_delivery: "Apstiprināt paletes piegādi",
   ed_zoom: "Izvēršanas poga",
+  ed_animations: "Animācijas",
   ed_illustration_theme: "Ilustrācijas tēma",
   theme_auto: "Sekot tēmai",
   theme_day: "Diena",

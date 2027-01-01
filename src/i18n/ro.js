@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Confirmă înainte de scădere",
   ed_confirm_delivery: "Confirmă livrarea paletului",
   ed_zoom: "Buton extindere",
+  ed_animations: "Animații",
   ed_illustration_theme: "Temă ilustrație",
   theme_auto: "Urmează tema",
   theme_day: "Zi",

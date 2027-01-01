@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Confirmer avant prise",
   ed_confirm_delivery: "Confirmer livraison palette",
   ed_zoom: "Bouton d'agrandissement",
+  ed_animations: "Animations",
   ed_illustration_theme: "Thème de l'illustration",
   theme_auto: "Suivre le thème",
   theme_day: "Jour",

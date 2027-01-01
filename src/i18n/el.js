@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Επιβεβαίωση πριν τη λήψη",
   ed_confirm_delivery: "Επιβεβαίωση παράδοσης παλέτας",
   ed_zoom: "Κουμπί μεγέθυνσης",
+  ed_animations: "Κινούμενα σχέδια",
   ed_illustration_theme: "Θέμα εικονογράφησης",
   theme_auto: "Ακολούθησε το θέμα",
   theme_day: "Ημέρα",

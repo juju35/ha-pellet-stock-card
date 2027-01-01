@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Потвърди преди вземане",
   ed_confirm_delivery: "Потвърди доставка на пале",
   ed_zoom: "Бутон за разширяване",
+  ed_animations: "Анимации",
   ed_illustration_theme: "Тема на илюстрацията",
   theme_auto: "Следвай темата",
   theme_day: "Ден",

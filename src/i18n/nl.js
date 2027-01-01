@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Bevestigen voor afname",
   ed_confirm_delivery: "Palletlevering bevestigen",
   ed_zoom: "Vergrootknop",
+  ed_animations: "Animaties",
   ed_illustration_theme: "Illustratiethema",
   theme_auto: "Thema volgen",
   theme_day: "Dag",

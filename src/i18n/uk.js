@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Підтверджувати взяття",
   ed_confirm_delivery: "Підтверджувати доставку",
   ed_zoom: "Кнопка розгортання",
+  ed_animations: "Анімації",
   ed_illustration_theme: "Тема ілюстрації",
   theme_auto: "Як у темі",
   theme_day: "День",
