@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Bekræft før forbrug",
   ed_confirm_delivery: "Bekræft pallelevering",
   ed_zoom: "Udvid-knap",
+  ed_animations: "Animationer",
   ed_illustration_theme: "Illustrationstema",
   theme_auto: "Følg temaet",
   theme_day: "Dag",

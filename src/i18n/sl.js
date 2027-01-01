@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Potrdi pred odvzemom",
   ed_confirm_delivery: "Potrdi dostavo palete",
   ed_zoom: "Gumb za povečavo",
+  ed_animations: "Animacije",
   ed_illustration_theme: "Tema ilustracije",
   theme_auto: "Sledi temi",
   theme_day: "Dan",

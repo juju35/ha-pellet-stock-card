@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Confirmar antes de tirar 1",
   ed_confirm_delivery: "Confirmar entrega da palete",
   ed_zoom: "Botão expandir",
+  ed_animations: "Animações",
   ed_illustration_theme: "Tema da ilustração",
   theme_auto: "Seguir o tema",
   theme_day: "Dia",

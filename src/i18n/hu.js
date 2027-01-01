@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Megerősítés kivétel előtt",
   ed_confirm_delivery: "Raklap szállítás megerősítése",
   ed_zoom: "Nagyítás gomb",
+  ed_animations: "Animációk",
   ed_illustration_theme: "Illusztráció témája",
   theme_auto: "Téma követése",
   theme_day: "Nappal",

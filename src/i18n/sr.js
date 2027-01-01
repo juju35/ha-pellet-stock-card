@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Потврди пре узимања",
   ed_confirm_delivery: "Потврди испоруку палете",
   ed_zoom: "Дугме за увећање",
+  ed_animations: "Анимације",
   ed_illustration_theme: "Тема илустрације",
   theme_auto: "Прати тему",
   theme_day: "Дан",

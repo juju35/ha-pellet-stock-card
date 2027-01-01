@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Conferma prima di prelevare",
   ed_confirm_delivery: "Conferma consegna bancale",
   ed_zoom: "Pulsante espandi",
+  ed_animations: "Animazioni",
   ed_illustration_theme: "Tema illustrazione",
   theme_auto: "Segui il tema",
   theme_day: "Giorno",

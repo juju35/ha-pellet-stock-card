@@ -167,6 +167,7 @@ season_end: "12-31"
 | `show_budget` | `true` | Both: show the season budget tile when `pallet_price` or `spent_season` is set |
 | `compact` | `false` | Full card: hide the weekly chart for a shorter card |
 | `illustration_theme` | `auto` | Both: `auto` (follow Home Assistant's theme), `day` or `night` |
+| `animations` | `true` | Both: the animations and the transitions: `false` stops everything that moves in this card, as the reduced motion setting of the system does for all of them |
 | `language` | Home Assistant's | Both: override the card language (22 languages) |
 
 ### Pellet Stock mini

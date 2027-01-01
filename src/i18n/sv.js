@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Bekräfta före uttag",
   ed_confirm_delivery: "Bekräfta leverans",
   ed_zoom: "Förstoringsknapp",
+  ed_animations: "Animationer",
   ed_illustration_theme: "Illustrationstema",
   theme_auto: "Följ temat",
   theme_day: "Dag",

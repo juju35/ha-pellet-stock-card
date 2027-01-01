@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Potvrdiť pred odobratím",
   ed_confirm_delivery: "Potvrdiť doručenie palety",
   ed_zoom: "Tlačidlo zväčšenia",
+  ed_animations: "Animácie",
   ed_illustration_theme: "Téma ilustrácie",
   theme_auto: "Podľa témy",
   theme_day: "Deň",

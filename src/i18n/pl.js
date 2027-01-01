@@ -76,6 +76,7 @@ export default {
   ed_confirm_take: "Potwierdzaj pobranie",
   ed_confirm_delivery: "Potwierdzaj dostawę",
   ed_zoom: "Przycisk powiększenia",
+  ed_animations: "Animacje",
   ed_illustration_theme: "Motyw ilustracji",
   theme_auto: "Zgodnie z motywem",
   theme_day: "Dzień",

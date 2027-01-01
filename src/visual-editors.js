@@ -13,6 +13,7 @@ export class PelletStockEditorBase extends HTMLElement {
       preset: "pellets",
       season_end: "04-25",
       illustration_theme: "auto",
+      animations: true,
       language: "",
       show_chart: true,
       show_budget: true,
@@ -127,6 +128,7 @@ export class PelletStockEditorBase extends HTMLElement {
           },
           ...this._extraAppearance(tr),
           { name: "illustration_theme", selector: { select: { mode: "dropdown", options: ["auto", "day", "night"].map((v) => ({ value: v, label: tr(`theme_${v}`) })) } } },
+          { name: "animations", selector: { boolean: {} } },
           {
             name: "language",
             selector: { select: { mode: "dropdown", options: [{ value: "", label: tr("lang_auto") }, ...LANGUAGES.map(([value, label]) => ({ value, label }))] } },
